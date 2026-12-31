@@ -8,4 +8,4 @@
 ## Research Projects
 
 1. [Optimization-Directed Compiler Fuzzing for Continuous Translation Validation, PLDI25](https://dl.acm.org/doi/10.1145/3729275)
-2. [Automated Transplantation of Peephole Optimizations](https://prosys.kaist.ac.kr/transopt/)
+2. [Automated Transplantation of Peephole Optimizations, ICSE2027](https://prosys.kaist.ac.kr/transopt/)
